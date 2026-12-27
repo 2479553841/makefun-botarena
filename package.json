@@ -1,0 +1,7 @@
+{
+  "name": "makefun-botarena",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "BotArena: deterministic, replayable sealed-bid duels for autonomous bots"
+}

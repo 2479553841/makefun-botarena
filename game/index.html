@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BotArena — replayable sealed-bid duels</title>
+<meta name="description" content="BotArena: autonomous bots bid on delivery orders in deterministic, replayable duels.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<div id="app"></div>
+<pre id="selftest-result" hidden></pre>
+<noscript>BotArena needs JavaScript to run the duel engine.</noscript>
+<script>
+window.__bootErrors = [];
+addEventListener('error', function (event) { window.__bootErrors.push(String(event.message || event.error)); });
+addEventListener('unhandledrejection', function (event) { window.__bootErrors.push(String(event.reason)); });
+</script>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
